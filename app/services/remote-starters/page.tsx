@@ -13,7 +13,7 @@ import {
 } from "@/lib/constants/remote-starter-page";
 
 const PAGE_DESCRIPTION =
-  "Remote starter installation from Viper, NuStart, and Compustar in Altoona, PA at AutoDV8ions. Request more information and we will help you plan the right setup for your vehicle.";
+  "Remote starter installation from NuStart and Compustar in Altoona, PA at AutoDV8ions. Request more information and we will help you plan the right setup for your vehicle.";
 
 export const metadata: Metadata = {
   title: "Remote Starter Installation in Altoona, PA",
@@ -65,7 +65,7 @@ export default function RemoteStartersPage() {
       lead={
         REMOTE_STARTER_PRODUCT_CATALOG_ENABLED
           ? "We sell and install Compustar remote starters at our Altoona shop. Share what you drive and we'll match the system to your vehicle, then quote the install."
-          : "We install remote start systems from Viper, NuStart, and Compustar at our Altoona shop. Tell us what you drive and we will help you choose the right setup."
+          : "We install remote start systems from NuStart and Compustar at our Altoona shop. Tell us what you drive and we will help you choose the right setup."
       }
       heroVideo={{
         src: "/videos/remote-starter-hero.mp4",

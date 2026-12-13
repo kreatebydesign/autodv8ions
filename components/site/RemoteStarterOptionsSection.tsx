@@ -9,7 +9,7 @@ const RANGE_OPTIONS = [
   },
 ] as const;
 
-const BRANDS = ["Viper", "NuStart", "Compustar"] as const;
+const BRANDS = ["NuStart", "Compustar"] as const;
 
 export default function RemoteStarterOptionsSection() {
   return (
@@ -27,7 +27,7 @@ export default function RemoteStarterOptionsSection() {
               Remote Start Options for Your Vehicle
             </h2>
             <p className="mt-5 max-w-xl text-sm leading-[1.75] text-white/48 sm:text-[0.95rem]">
-              Remote start options from Viper, NuStart, and Compustar. Not sure
+              Remote start options from NuStart and Compustar. Not sure
               which setup is right for your vehicle? Send us a message and
               we&apos;ll help you figure it out.
             </p>
@@ -47,7 +47,7 @@ export default function RemoteStarterOptionsSection() {
             </div>
 
             <p className="mt-10 max-w-xl text-xs leading-relaxed text-white/32">
-              Viper, NuStart, and Compustar are trademarks of their respective
+              NuStart and Compustar are trademarks of their respective
               owners. AutoDV8ions is an independent installer in Altoona, PA.
             </p>
           </div>
